@@ -1,0 +1,14 @@
+{
+  "name": "u-aldy998-one-word-monday-5ee29a92-entry",
+  "version": "1.0.0",
+  "description": "A one-word program that writes one word for Monday to /output/entry.txt.",
+  "license": "MIT",
+  "main": "main.ts",
+  "type": "module",
+  "scripts": {
+    "start": "node main.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
